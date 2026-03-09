@@ -14,4 +14,19 @@ public class Main {
             System.out.println("i = " + i);
         }
     }
+
+    /**
+     * Calculates the division of two numbers.
+     *
+     * @param dividend the number to be divided
+     * @param divisor  the number to divide by
+     * @return the result of dividend divided by divisor
+     * @throws ArithmeticException if divisor is zero
+     */
+    public static double divide(double dividend, double divisor) {
+        if (divisor == 0) {
+            throw new ArithmeticException("Division by zero is not allowed");
+        }
+        return dividend / divisor;
+    }
 }
