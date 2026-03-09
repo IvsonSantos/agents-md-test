@@ -14,4 +14,34 @@ public class Main {
             System.out.println("i = " + i);
         }
     }
+
+    /**
+     * Divides the dividend by the divisor and returns the quotient.
+     *
+     * <p>This method performs arithmetic division of two double values.
+     * It includes validation to prevent division by zero errors.
+     *
+     * @param dividend the number to be divided (numerator)
+     * @param divisor the number to divide by (denominator)
+     * @return the quotient of dividend divided by divisor
+     * @throws IllegalArgumentException if divisor is zero
+     *
+     * @example
+     * <pre>
+     * double result = divide(10.0, 2.0);  // Returns 5.0
+     * double result = divide(7.0, 3.0);   // Returns 2.333...
+     * double result = divide(100.0, 4.0); // Returns 25.0
+     * </pre>
+     *
+     * @see Math for other mathematical operations
+     */
+    public static double divide(double dividend, double divisor) {
+        // Validate that divisor is not zero to prevent division by zero error
+        if (divisor == 0.0) {
+            throw new IllegalArgumentException("Divisor cannot be zero");
+        }
+
+        // Perform and return the division operation
+        return dividend / divisor;
+    }
 }
